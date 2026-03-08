@@ -1,0 +1,6 @@
+.gemini/
+SKILL.md/
+node_modules/
+.DS_Store
+*.tmp
+*.log

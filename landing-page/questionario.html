@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Solicite seu projeto de aplicativos ou planilhas inteligentes.">
+    <title>Conte um pouco sobre o seu projeto | Márcio Business Tecnologia</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body style="background-color: #0f0f0f;">
+
+    <section class="form-section">
+        <div class="container">
+            <a href="index.html" class="back-link"><i data-lucide="arrow-left"></i> Voltar para o site</a>
+            
+            <div class="form-card">
+                <div class="form-header fade-in-up">
+                    <h1>Conte um pouco sobre o seu projeto</h1>
+                    <p>Com essas informações, consigo entender melhor o seu projeto e propor a solução ideal. Leva menos de 2 minutos para preencher.</p>
+                </div>
+
+                <form id="projeto-form" action="#" class="fade-in-up delay-1">
+                    
+                    <!-- Seção 1 -->
+                    <h2 class="section-title-form">Informações de contato</h2>
+                    
+                    <div class="form-group">
+                        <label for="nome">Nome completo</label>
+                        <input type="text" id="nome" name="nome" class="form-control" placeholder="Ex: João da Silva" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group" style="margin-bottom: 0;">
+                            <label for="telefone">Telefone</label>
+                            <input type="tel" id="telefone" name="telefone" class="form-control" placeholder="(00) 00000-0000" required>
+                            <label class="checkbox-group">
+                                <input type="checkbox" id="is_whatsapp" name="is_whatsapp" checked>
+                                Este número também é WhatsApp
+                            </label>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" class="form-control" placeholder="seuemail@email.com" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="empresa">Empresa / Negócio</label>
+                        <input type="text" id="empresa" name="empresa" class="form-control" placeholder="Nome da empresa ou projeto">
+                    </div>
+
+                    <!-- Seção 2 -->
+                    <h2 class="section-title-form">Sobre o projeto</h2>
+
+                    <div class="form-group">
+                        <label for="tipo_solucao">Qual tipo de solução você precisa?</label>
+                        <select id="tipo_solucao" name="tipo_solucao" class="form-control" required>
+                            <option value="" disabled selected>Selecione uma opção</option>
+                            <option value="Aplicativo Web">Aplicativo Web</option>
+                            <option value="Sistema de gestão">Sistema de gestão</option>
+                            <option value="Planilha profissional">Planilha profissional em Excel</option>
+                            <option value="Dashboard">Dashboard ou análise de dados</option>
+                            <option value="IA">Aplicação com Inteligência Artificial</option>
+                            <option value="Indeciso">Ainda não tenho certeza</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="objetivo">Qual o objetivo principal da solução?</label>
+                        <textarea id="objetivo" name="objetivo" class="form-control" placeholder="Exemplo: Preciso de um sistema para controlar clientes, vendas e gerar relatórios mensais." required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="descricao">Descreva detalhadamente o que você precisa</label>
+                        <span class="help-text-inline">• funcionalidades desejadas<br>• tipo de controle necessário<br>• como o processo funciona hoje<br>• quais problemas você quer resolver</span>
+                        <textarea id="descricao" name="descricao" class="form-control large" placeholder="Exemplo: Preciso de um sistema que permita cadastrar clientes, registrar vendas e gerar relatórios mensais com gráficos de faturamento." required></textarea>
+                    </div>
+
+                    <!-- Seção 3 -->
+                    <h2 class="section-title-form">Referências</h2>
+
+                    <div class="form-group">
+                        <label for="referencia">Você possui algum modelo ou referência?</label>
+                        <input type="text" id="referencia" name="referencia" class="form-control" placeholder="Ex: https://site.com/exemplo (link de site, sistema, imagem ou planilha)">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="arquivo">Deseja enviar alguma imagem ou arquivo?</label>
+                        <input type="file" id="arquivo" name="arquivo" class="form-control" accept=".jpg,.png,.pdf,.xlsx">
+                        <span class="help-text">Envie prints, modelos ou exemplos do que você deseja. Tipos permitidos: jpg, png, pdf, xlsx.</span>
+                    </div>
+
+                    <!-- Seção 4 -->
+                    <h2 class="section-title-form">Informações adicionais</h2>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="prazo">Prazo desejado para o projeto</label>
+                            <select id="prazo" name="prazo" class="form-control">
+                                <option value="Sem prazo definido">Sem prazo definido</option>
+                                <option value="Até 15 dias">Até 15 dias</option>
+                                <option value="Até 30 dias">Até 30 dias</option>
+                                <option value="Até 60 dias">Até 60 dias</option>
+                                <option value="Mais de 60 dias">Mais de 60 dias</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="orcamento">Orçamento estimado</label>
+                            <select id="orcamento" name="orcamento" class="form-control">
+                                <option value="Ainda não definido">Ainda não definido</option>
+                                <option value="Até R$ 1.000">Até R$ 1.000</option>
+                                <option value="R$ 1.000 a R$ 3.000">R$ 1.000 a R$ 3.000</option>
+                                <option value="R$ 3.000 a R$ 5.000">R$ 3.000 a R$ 5.000</option>
+                                <option value="Acima de R$ 5.000">Acima de R$ 5.000</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="adicional">Algo mais que você gostaria de acrescentar?</label>
+                        <textarea id="adicional" name="adicional" class="form-control" placeholder="Qualquer informação adicional que ajude a entender melhor o seu projeto."></textarea>
+                    </div>
+
+                    <button type="submit" id="btn-submit" class="btn-submit">Enviar solicitação de projeto</button>
+                    <p class="submit-note" id="submit-message">Após o envio, entrarei em contato para entender melhor sua necessidade.</p>
+
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        lucide.createIcons();
+    </script>
+    
+    <!-- Supabase JS -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script>
+        // Inicializando o Supabase
+        const SUPABASE_URL = 'https://xjjkjpgpkvbyzwgimlsy.supabase.co';
+        const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InhqamtqcGdwa3ZieXp3Z2ltbHN5Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI5NjgzNjgsImV4cCI6MjA4ODU0NDM2OH0.5nQTf58tDIsYv8pYxDZKrS7xSwrTo-4lDzSwpb3eKvQ';
+        
+        // Desativando persistência de sessão para evitar erros de CORS/localStorage rodando direto do arquivo no PC
+        const supabaseClient = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY, {
+            auth: { persistSession: false }
+        });
+
+        const form = document.getElementById('projeto-form');
+        const btnSubmit = document.getElementById('btn-submit');
+        const submitMessage = document.getElementById('submit-message');
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            // Estado de carregamento
+            const originalBtnText = btnSubmit.innerHTML;
+            btnSubmit.innerHTML = 'Enviando... <i data-lucide="loader" class="lucide-spin" style="display:inline-block; vertical-align:middle; width: 18px;"></i>';
+            btnSubmit.disabled = true;
+            submitMessage.style.color = '#b3b3b3';
+            submitMessage.textContent = 'Enviando sua solicitação, por favor aguarde...';
+            lucide.createIcons();
+
+            try {
+                // Pegando os dados do formulário
+                const formData = new FormData(form);
+                const arquivoInput = document.getElementById('arquivo');
+                const file = arquivoInput.files[0];
+                let arquivo_url = null;
+
+                // 1. Upload do Arquivo (se existir)
+                if (file) {
+                    const fileExt = file.name.split('.').pop();
+                    const fileName = `${Date.now()}_${Math.random().toString(36).substring(7)}.${fileExt}`;
+                    const filePath = `uploads/${fileName}`;
+
+                    submitMessage.textContent = 'Enviando arquivo em anexo...';
+
+                    const { error: uploadError, data: uploadData } = await supabaseClient.storage
+                        .from('projetos_arquivos')
+                        .upload(filePath, file);
+
+                    if (uploadError) {
+                        console.error('Erro de upload:', uploadError);
+                        alert('Falha ao enviar arquivo: ' + uploadError.message);
+                        throw uploadError;
+                    }
+
+                    // Pegar a URL pública do arquivo
+                    const { data: publicUrlData } = supabaseClient.storage
+                        .from('projetos_arquivos')
+                        .getPublicUrl(filePath);
+                        
+                    arquivo_url = publicUrlData.publicUrl;
+                }
+
+                // 2. Inserir dados na Tabela
+                submitMessage.textContent = 'Salvando os dados do projeto...';
+                
+                const leadData = {
+                    nome: formData.get('nome'),
+                    telefone: formData.get('telefone'),
+                    is_whatsapp: formData.get('is_whatsapp') === 'on',
+                    email: formData.get('email'),
+                    empresa: formData.get('empresa'),
+                    tipo_solucao: formData.get('tipo_solucao'),
+                    objetivo: formData.get('objetivo'),
+                    descricao: formData.get('descricao'),
+                    referencia: formData.get('referencia'),
+                    prazo: formData.get('prazo'),
+                    orcamento: formData.get('orcamento'),
+                    adicional: formData.get('adicional'),
+                    arquivo_url: arquivo_url
+                };
+
+                const { error: insertError } = await supabaseClient
+                    .from('projetos_leads')
+                    .insert([leadData]);
+
+                if (insertError) {
+                    console.error('Erro de insert:', insertError);
+                    alert('Falha ao salvar no banco de dados: ' + insertError.message);
+                    throw insertError;
+                }
+
+                // Sucesso
+                btnSubmit.innerHTML = 'Solicitação Enviada com Sucesso!';
+                btnSubmit.style.backgroundColor = '#2eb67d';
+                submitMessage.style.color = 'var(--emerald)';
+                submitMessage.textContent = 'Obrigado! Entrarei em contato em breve.';
+                form.reset();
+                
+            } catch (error) {
+                console.error('Erro geral ao enviar:', error);
+                submitMessage.style.color = 'var(--danger)';
+                submitMessage.innerHTML = `Ocorreu um erro ao enviar: <strong>${error.message || 'Erro desconhecido'}</strong>`;
+                btnSubmit.innerHTML = originalBtnText;
+                btnSubmit.disabled = false;
+            }
+        });
+    </script>
+</body>
+</html>
